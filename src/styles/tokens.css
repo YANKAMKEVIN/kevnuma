@@ -1,0 +1,36 @@
+:root {
+  --nuit: #1e2a4a;
+  --nuit-douce: #55607e;
+  --ecume: #fff7e8;
+  --papier: #fffdf7;
+  --sable: #fbe7c2;
+  --sable-fonce: #e9c98f;
+  --lagon: #1fb5b0;
+  --lagon-fonce: #0f7f86;
+  --lagon-clair: #9be6de;
+  --ocean: #2c6fd6;
+  --ocean-fonce: #1d4e9e;
+  --ocean-clair: #a9c8f5;
+  --soleil: #ffc23d;
+  --soleil-fonce: #e09a12;
+  --corail: #ff7a59;
+  --corail-fonce: #d9573a;
+  --algue: #4cc27a;
+  --algue-fonce: #2e8f55;
+  --orchidee: #9a6bf0;
+  --orchidee-fonce: #6e45c9;
+  --rose: #ff8eb0;
+  --gris: #c5c3d2;
+
+  --ombre-papier: 4px 6px 0 rgba(30, 42, 74, 0.14);
+  --ombre-douce: 0 12px 32px rgba(30, 42, 74, 0.16);
+  --rayon: 28px;
+  --rayon-petit: 18px;
+
+  --police-titre: 'Baloo 2', 'Avenir Next Rounded', system-ui, sans-serif;
+  --police-nombre: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+
+  --haut-sur: env(safe-area-inset-top, 0px);
+  --bas-sur: env(safe-area-inset-bottom, 0px);
+  --rebond: cubic-bezier(0.34, 1.56, 0.64, 1);
+}

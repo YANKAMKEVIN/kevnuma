@@ -1,0 +1,304 @@
+/* L'espace parents adopte un ton plus sobre. */
+.parent,
+.barriere {
+  font-size: 17px;
+}
+.barriere__carte {
+  width: min(460px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px;
+  border: 3px solid var(--nuit);
+  border-radius: var(--rayon);
+  background: var(--papier);
+  box-shadow: var(--ombre-papier);
+  text-align: center;
+}
+.barriere__question {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 600;
+}
+.barriere__erreur {
+  margin: 0;
+  color: var(--corail-fonce);
+  font-weight: 600;
+}
+.pave {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  width: 100%;
+}
+.onglets {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+}
+.onglet {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border: 2.5px solid var(--nuit);
+  border-radius: 999px;
+  background: var(--papier);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.onglet--actif {
+  background: var(--nuit);
+  color: #fff;
+}
+.parent__contenu {
+  padding: 20px;
+  border: 3px solid var(--nuit);
+  border-radius: var(--rayon);
+  background: var(--papier);
+}
+.parent h3 {
+  margin: 22px 0 10px;
+  font-size: 22px;
+}
+.selecteur {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.puce {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px 6px 6px;
+  border: 2.5px solid var(--nuit);
+  border-radius: 999px;
+  background: var(--ecume);
+  font-weight: 600;
+}
+.puce--active {
+  background: var(--lagon);
+  color: #fff;
+}
+.tuiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+}
+.tuile {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: var(--ecume);
+  border: 2px solid var(--sable-fonce);
+}
+.tuile strong {
+  font-size: 28px;
+  font-weight: 600;
+}
+.tuile span {
+  color: var(--nuit-douce);
+  font-size: 15px;
+}
+.domaines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.domaine {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  align-items: center;
+}
+.domaine__nom {
+  font-weight: 600;
+  grid-row: span 2;
+}
+.domaine__detail {
+  color: var(--nuit-douce);
+  font-size: 14px;
+}
+.jauge {
+  height: 16px;
+  border: 2px solid var(--nuit);
+  border-radius: 999px;
+  background: var(--ecume);
+  overflow: hidden;
+}
+.jauge__plein {
+  display: block;
+  height: 100%;
+  background: var(--lagon);
+}
+.jauge__plein--calcul { background: var(--ocean); }
+.jauge__plein--tables { background: var(--soleil); }
+.jauge__plein--problemes { background: var(--corail); }
+.jauge__plein--fractions { background: var(--orchidee); }
+.jauge__plein--decimaux { background: var(--algue); }
+.pratique {
+  width: 100%;
+  max-width: 560px;
+}
+.pratique__barre { fill: var(--lagon-clair); stroke: var(--nuit); stroke-width: 1.5; }
+.pratique__barre--ok { fill: var(--lagon); }
+.pratique__objectif { stroke: var(--corail); stroke-width: 2; stroke-dasharray: 5 5; }
+.pratique__jour { font-size: 10px; fill: var(--nuit-douce); }
+.conseil {
+  margin-top: 18px;
+  padding: 12px 16px;
+  border-left: 6px solid var(--corail);
+  border-radius: 12px;
+  background: #fff1ea;
+}
+.competences {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.competences th {
+  text-align: left;
+  color: var(--nuit-douce);
+  font-weight: 600;
+  padding: 6px 4px;
+  border-bottom: 2px solid var(--sable-fonce);
+}
+.competences td {
+  padding: 8px 4px;
+  border-bottom: 1px solid #efe3cc;
+}
+.etat {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.etat--fragile { background: #ffe0d6; color: var(--corail-fonce); }
+.etat--en-cours { background: #fff1c9; color: #8a5d00; }
+.etat--acquis { background: #d9f5e3; color: var(--algue-fonce); }
+.vide {
+  color: var(--nuit-douce);
+}
+.reglages__pour {
+  margin: 0 0 10px;
+}
+.ligne {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #efe3cc;
+}
+.ligne__texte {
+  display: flex;
+  flex-direction: column;
+  max-width: 420px;
+}
+.ligne__titre {
+  font-weight: 600;
+}
+.ligne__aide {
+  color: var(--nuit-douce);
+  font-size: 14px;
+}
+.segments {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 2.5px solid var(--nuit);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.segment {
+  padding: 8px 14px;
+  border: none;
+  background: var(--papier);
+  font-weight: 600;
+}
+.segment + .segment {
+  border-left: 2px solid var(--nuit);
+}
+.segment--actif {
+  background: var(--lagon);
+  color: #fff;
+}
+.interrupteur {
+  width: 64px;
+  height: 36px;
+  padding: 3px;
+  border: 2.5px solid var(--nuit);
+  border-radius: 999px;
+  background: #ddd6c6;
+}
+.interrupteur span {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--nuit);
+  transition: transform 0.2s;
+}
+.interrupteur--on {
+  background: var(--algue);
+}
+.interrupteur--on span {
+  transform: translateX(26px);
+}
+.ligne select {
+  padding: 8px 12px;
+  border: 2.5px solid var(--nuit);
+  border-radius: 12px;
+  background: #fff;
+  max-width: 260px;
+}
+.donnees__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.donnees__actions label {
+  cursor: pointer;
+}
+.donnees__msg {
+  font-weight: 600;
+}
+.donnees__profils {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.donnees__profils li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #efe3cc;
+}
+.donnees__confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.methode p,
+.methode li {
+  line-height: 1.5;
+}
+.methode h3 {
+  margin-top: 18px;
+}
